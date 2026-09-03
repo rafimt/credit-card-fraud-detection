@@ -66,20 +66,41 @@ credit-card-fraud-detection/
 
 ## Figures
 
-| | |
-|---|---|
-| `01_class_imbalance` | class counts & share |
-| `02_amount_distribution` | Amount by class |
-| `03_time_of_day` | activity & fraud rate by hour |
-| `04_top_features_by_class` | most discriminative PCA features |
-| `05_correlation_heatmap` | full correlation matrix |
-| `06_class_correlation_bar` | feature correlation with fraud |
-| `07_roc_pr_curves` | ROC & Precision-Recall curves |
-| `08_confusion_matrices` | per-model confusion matrices |
-| `09_threshold_tuning` | precision/recall/F1 vs threshold |
-| `10_threshold_confusion` | default vs tuned threshold |
-| `11_feature_importance` | top model features |
-| `12_model_comparison` | PR-AUC leaderboard |
+**Class imbalance — fraud is only 0.17% of transactions**
+![Class imbalance](reports/figures/01_class_imbalance.png)
+
+**Transaction amount by class**
+![Amount distribution](reports/figures/02_amount_distribution.png)
+
+**Activity and fraud rate by hour of day**
+![Time of day](reports/figures/03_time_of_day.png)
+
+**Most discriminative PCA features (fraud vs legit)**
+![Top features by class](reports/figures/04_top_features_by_class.png)
+
+**Correlation heatmap**
+![Correlation heatmap](reports/figures/05_correlation_heatmap.png)
+
+**Feature correlation with fraud**
+![Class correlation bar](reports/figures/06_class_correlation_bar.png)
+
+**ROC & Precision–Recall curves**
+![ROC and PR curves](reports/figures/07_roc_pr_curves.png)
+
+**Per-model confusion matrices**
+![Confusion matrices](reports/figures/08_confusion_matrices.png)
+
+**Precision / recall / F1 vs decision threshold**
+![Threshold tuning](reports/figures/09_threshold_tuning.png)
+
+**Default vs tuned threshold**
+![Threshold confusion](reports/figures/10_threshold_confusion.png)
+
+**Top model features**
+![Feature importance](reports/figures/11_feature_importance.png)
+
+**Model comparison — PR-AUC leaderboard**
+![Model comparison](reports/figures/12_model_comparison.png)
 
 ## Reproduce
 
